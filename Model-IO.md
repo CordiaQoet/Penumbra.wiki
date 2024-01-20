@@ -62,6 +62,13 @@ There have been (fair) queries as to why we do not use FBX (another commonly use
 If your preferred 3D workspace does not currently support glTF, Blender is free, and able to import and export both glTF and FBX, and as such can be used to convert between the two formats. This is recognised to be clunky, and a more robust solution may be implemented in future - but for now, we're focused on making the glTF output as watertight as possible!
 
 ## Changelog
+**1.0.0.3**
+- both import and export can now report warnings if non-fatal issues occured.
+- export has a new option that will generate missing bones.<br/>**warning:** this can hide misconfigured skeletons, and leave you with a useless export. only enable for models that you know have broken weighting.
+- imports with 2 or more shape keys on the same mesh should no longer break.
+- exports with missing materials will now fall back to a plain white material.
+- documentation links have been added (you're looking at the page right now!)
+
 **1.0.0.2**
 - import will calculate main model bounding box
 - import will copy element ids from the model it is replacing
