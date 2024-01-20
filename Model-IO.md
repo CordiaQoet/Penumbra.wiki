@@ -30,3 +30,26 @@ These settings are based on Blender 4.0. Older versions may have slightly differ
 - [x] **Include 🡒 Data 🡒 Custom Properties**<br/>Enable if using custom properties to [author attributes](#attributes).
 - [x] **Mesh 🡒 Tangents**<br/>Typically should be enabled. While Penumbra _can_ calculate tangents, it's recommended that you leave that up to blender unless receiving errors.
 - [ ] **Shape Keys 🡒 Optimize Shape Keys -> Use Sparse Accessor if better:**<br/>**Must** be disabled, or imports will likely fail.
+
+## Changelog
+**1.0.0.2**
+- import will calculate main model bounding box
+- import will copy element ids from the model it is replacing
+- import will generate a white (1, 1, 1, 1) vertex colour attribute if none exists in the source file
+- fixes for export path resolution when using file swaps
+
+**1.0.0.0**
+- we're public babyyyyyyyy
+- import will now correctly calculate bitangents
+- import will now attempt to calculate tangents (to use for bitangents) if they're missing
+
+**0.8.3.6**
+- export will now try to compose materials and textures
+
+**0.8.3.5**
+- materials and attributes are now exported and imported from gltf
+- you can now instruct import to maintain existing materials and attributes already in penumbra
+- errors during export and import are now reported correctly, in a nicer ui
+
+**0.8.3.4**
+- rudimentary .mdl↔.gltf import and export is now available in the models advanced editing tab!
