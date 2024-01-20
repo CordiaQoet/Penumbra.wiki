@@ -1,3 +1,4 @@
-# Penumbra technical documentation
+## Contents
 
-This documentation is a work in progress. Please check back later.
+- [Model IO](https://github.com/xivdev/Penumbra/wiki/Model-IO)<br/>
+  Documentation and recommended configuration for working with the .mdl file format in Penumbra.
