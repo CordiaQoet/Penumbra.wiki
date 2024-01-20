@@ -19,7 +19,17 @@ These settings are based on Blender 4.0. Older versions may have slightly differ
 
 ### Attributes
 
-TODO
+Attributes are imported and exported from glTF as "extras". You can edit these on a per-sub-mesh basis. Only boolean extras with the value of `true` will be considered.
+
+#### Blender
+
+In blender, glTF extras are imported and exported as object custom properties. These can be found and edited in the Properties pane, under Object Properties 🡒 Custom Properties. If adding a new attribute, make sure to set the Type to Boolean.
+
+<details>
+  <summary>Click for visual example</summary>
+  <img src="https://github.com/xivdev/Penumbra/assets/534235/2253d2f2-e92a-4ef4-aa46-49b573c47ca4)">
+</details>
+
 
 <h2 id="9b49d296-23ab-410a-845b-a3be769b71ea">Import</h2>
 
@@ -45,9 +55,9 @@ These settings are based on Blender 4.0. Older versions may have slightly differ
 
 <h3 id="f7bfa104-6fed-40e5-ac25-2fd0ca6520db">Why glTF?<h3>
 
-[glTF] is a open source industry standard format, published by the Khronos Group (OpenGL, Vulkan, et. al.). As a format, it offers all the features required for accurate model data import and export in penumbra, and is well-supported in a growing number of 3D workspace tools.
+[glTF] is a open source industry standard format, published by the Khronos Group (OpenGL, Vulkan, et. al.). As a format, it offers all the features required for accurate model data import and export in Penumbra, and is well-supported in a growing number of 3D workspace tools.
 
-There have been (fair) queries as to why we do not use FBX, another commonly used 3D data format, as support for glTF is lacking in many of Autodesk's products, such as 3ds Max. Unfortunately, FBX is a proprietary format owned by Autodesk - implementing support in Penumbra would be in breach of the SDK's license.
+There have been (fair) queries as to why we do not use FBX (another commonly used 3D data format), as support for glTF is lacking in many of Autodesk's products. Unfortunately, FBX is a proprietary format owned by Autodesk - implementing support in Penumbra would be in breach of the SDK's license.
 
 If your preferred 3D workspace does not currently support glTF, Blender is free, and able to import and export both glTF and FBX, and as such can be used to convert between the two formats. This is recognised to be clunky, and a more robust solution may be implemented in future - but for now, we're focused on making the glTF output as watertight as possible!
 
