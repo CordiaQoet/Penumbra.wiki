@@ -49,7 +49,7 @@ These settings are based on Blender 4.0. Older versions may have slightly differ
 - **Format**<br/>All options should work correctly, however "glTF Separate" is recommended if providing files for debugging purposes.
 - [x] **Include 🡒 Data 🡒 Custom Properties**<br/>Enable if using custom properties to [author attributes](#attributes).
 - [x] **Mesh 🡒 Tangents**<br/>Typically should be enabled. While Penumbra _can_ calculate tangents, it's recommended that you leave that up to blender unless receiving errors.
-- [ ] **Shape Keys 🡒 Optimize Shape Keys -> Use Sparse Accessor if better**<br/>**Must** be disabled, or imports will likely fail.
+- [ ] **Shape Keys 🡒 Optimize Shape Keys 🡒 Use Sparse Accessor if better**<br/>**Must** be disabled, or imports will likely fail.
 
 ## Questions
 
