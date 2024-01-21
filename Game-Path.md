@@ -1,4 +1,4 @@
-## __Little explanation of game paths:__ ##
+## __Little explanation about game paths:__ ##
 The game uses its own path system closed from the outside, it can't read stuff put randomly into your computer. That's what penumbra does, as a mod injector, it takes the files in your mod folder and tell the game when it tries to look for something to load "Hey, you're looking for that file? Take this one instead". This is managed by the File Redirections tab in the Advanced Editing of your mods.
 
 3d Model:
