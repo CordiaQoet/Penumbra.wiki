@@ -1,5 +1,7 @@
 ## Contents
 
+- [Explanation about game paths](Game-Path)<br/>
+
 - [Modpacking with Penumbra](Modpacking)<br/>
   How to use Penumbra to pack your mods.
 
