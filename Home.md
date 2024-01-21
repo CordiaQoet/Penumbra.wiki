@@ -1,6 +1,6 @@
 ## Contents
 
-- [Reni Guides](https://reniguide.carrd.co)<br/>
+- [Reni Guides](https://reniguide.carrd.co) (external link)<br/>
   To get started with Penumbra and some other useful modding and posing plugins.
 
 - [Modpacking with Penumbra](Modpacking)<br/>
