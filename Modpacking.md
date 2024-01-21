@@ -32,4 +32,4 @@ Texture:
 Materials use full path to identify the textures they'll use.
 Models use only the file name, for example, the model `chara/equipment/e0730/model/c0201e0730_sho.mdl` uses `/mt_c0101e0730_sho_a.mtrl`, that means it will look for a material named like that, in the folder `chara/equipment/e0730/material/[variant ID]/`
 
-wip
+## wip
