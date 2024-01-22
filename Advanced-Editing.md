@@ -38,7 +38,7 @@ You can hover the "used x time(s)" on the right to know in which option(s) that 
 - Add from Clipboard to add any manipulations you have copied before (if any).
 - Same as before, except than remove all manipulations not present in your clipboard (if your clipboard have at least one valid manipulation).
 - Store all manipulations for that option to your clipboard.
-- Write as a Textools files (.meta).
+- Write as a Textools file (.meta).
 
 All sections work on the same idea: select what will be affected, then stage the edit with the "+" icon. That will add a new line than you can now edit.
 
@@ -50,7 +50,11 @@ Set the ID of the item and slot, hover each boxes to know what they do.
 ### Racial Model Edits (EQDP)<br/>
 ![](image/advanced-editing-meta-eqdp.png)<br/>
 Used to tell the game if it needs to use a dedicated model and/or material for a given race/gender.<br/>
-Set the ID of the item, race, gender and the slot.
+Set the ID of the item, race, gender and the slot.<br/>
+Male Midlander should be always ticked.<br/>
+If the box is unticked:<br/>
+- For male races other than Midlander, the game will use the midlander model/material.
+- For female races, the game will use the female midlander model/material, unless female midlander is disabled then will use the male midlander model/material.
 
 ### Variant Edits (IMC)<br/>
 ![](image/advanced-editing-meta-imc.png)<br/>
