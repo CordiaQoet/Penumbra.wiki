@@ -1,5 +1,5 @@
 ## Introduction<br/>
-This set of tabs is mostly used for mod authoring, you should fine everything you'd need to make or edit most mods.
+This set of tabs is mostly used for mod authoring, you should find everything you'd need to make or edit most mods.
 Most items have tooltips for more details about what they do.
 
 The tabs `File Redirections`, `Meta Manipulations`, `File Swaps` and `Import from Screen` have a header allowing one to switch between the different options of the mod.<br/>
@@ -10,7 +10,7 @@ From left to right:
 - Dropdown to select the option you're currently editing.
 
 ## File Redirections<br/>
-In this tab, you can tell what game file your mod will replace.<br/>
+Used to tell what game file the mod will replace.<br/>
 **⚠ All files need to be put in a subfolder into the mod folder to show here.**
 
 See that [section](Modpacking#little-explanation-about-game-paths) for a game path explanation.
@@ -101,7 +101,7 @@ Used to swap a file to another path, using only game path. Result is the same th
 
 ## Merge Mods<br/>
 ![](image/advanced-editing-merge.png)<br/>
-This tab is used to either merge or split your mod.<br/>
+Used to either merge or split your mod.<br/>
 ### Merge<br/>
 The first three lines are for merging, you set the target mod in the dropdown, then:
 - If your mod doesn't have any option, you have to set the group and option name. Penumbra will try to either create a new option if needed or add it to an existing option and merge.
@@ -112,15 +112,17 @@ Here you can create a new mod with all or only some options of the current mod. 
 
 ## Duplicates<br/>
 ![](image/advanced-editing-duplicate.png)<br/>
-This tab is useful if you want to reduce your mod size on your disk. By default, Penumbra already scan for duplicates and redirect them when you import new mods.<br/>
+Useful if you want to reduce your mod size on your disk. By default, Penumbra already scan for duplicates and redirect them when you import new mods.<br/>
 - `Scan for Duplicates` will generate a hash for each files to compare them. If it find any duplicate, a new button will appear to delete and redirect them, and a list of duplicate found. Hitting that button will remove the duplicate and redirect the files as needed.
 - `Re-Duplicate and Normalize Mod` will do as it says, creating folders so all files are arranged as [Groupname]/[Optionname]/[GamePath], duplicating files if needed. **This is especially useful when one wants to edit a mod from Heliosphere.**<br/>
 
 ## Material Reassignment<br/>
 ![](image/advanced-editing-material-reassignment.png)<br/>
-__Only shows up if at least one mdl exists in the mod.__<br/>
-
-<br/>WIP
+**Only shows up if at least one mdl exists in the mod.**<br/>
+Used mainly for old clothe mods, this tab is to edit which material the models in the mod will use for the skin.<br/>
+You can select which race/gender you want to edit, then the material suffix (usually `a`, `b` or `bibo`) and hit the `Change Material Suffix`.<br/>
+Alternatively, you can manually edit the material name in the table under and `Save All Changes`.<br/>
+Side note: The `Update Bibo Material` in the edit tab is basically doing an All Races and Genders, from b to bibo.<br/>
 
 ## Import from Screen<br/>
 ![](image/advanced-editing-import-from-screen.png)<br/>
