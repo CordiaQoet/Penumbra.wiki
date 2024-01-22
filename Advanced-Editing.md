@@ -112,11 +112,15 @@ Here you can create a new mod with all or only some options of the current mod. 
 
 ## Duplicates<br/>
 ![](image/advanced-editing-duplicate.png)<br/>
-
+This tab is useful if you want to reduce your mod size on your disk. By default, Penumbra already scan for duplicates and redirect them when you import new mods.<br/>
+- `Scan for Duplicates` will generate a hash for each files to compare them. If it find any duplicate, a new button will appear to delete and redirect them, and a list of duplicate found. Hitting that button will remove the duplicate and redirect the files as needed.
+- `Re-Duplicate and Normalize Mod` will do as it says, creating folders so all files are arranged as [Groupname]/[Optionname]/[GamePath], duplicating files if needed. **This is especially useful when one wants to edit a mod from Heliosphere.**<br/>
 
 ## Material Reassignment<br/>
 ![](image/advanced-editing-material-reassignment.png)<br/>
-WIP
+__Only shows up if at least one mdl exists in the mod.__<br/>
+
+<br/>WIP
 
 ## Import from Screen<br/>
 ![](image/advanced-editing-import-from-screen.png)<br/>
