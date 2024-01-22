@@ -137,3 +137,4 @@ WIP
 ![](image/advanced-editing-item-swaps.png)<br/>
 
 ## Missing Files<br/>
+![](image/advanced-editing-missing-files.png)<br/>
