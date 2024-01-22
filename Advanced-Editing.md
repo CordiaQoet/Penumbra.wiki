@@ -6,6 +6,7 @@ This set of tabs is mostly used for mod authoring, you should fine everything yo
 Most items have tooltips for more details about what they do.
 
 The tabs "File Redirections", "Meta Manipulations", "File Swaps" and "Import from Screen" have an header allowing one to switch between the different options of the mod
+![](image/advanced-editing-header.png)
 
 ## File Redirections
 In this tab, you can tell what game file your mod will replace.
