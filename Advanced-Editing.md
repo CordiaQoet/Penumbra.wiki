@@ -103,9 +103,18 @@ Used to swap a file to another path, using only game path. Result is the same th
 
 ## Merge Mods<br/>
 ![](image/advanced-editing-merge.png)<br/>
+This tab is used to either merge or split your mod.<br/>
+### Merge<br/>
+The first three lines are for merging, you set the target mod in the dropdown, then:
+- If your mod doesn't have any option, you have to set the group and option name. Penumbra will try to either create a new option if needed or add it to an existing option and merge.
+- If your mod have options, Penumbra will try to merge all of them.<br/>
+**⚠ If an option in the target mod already have the same redirection in the same option, the merging will fail and revert.**<br/>
+### Split<br/>
+Here you can create a new mod with all or only some options of the current mod. Set the new mod name and select which option(s) you want to split, then hit `Split Off X Option(s)`.<br/>
 
 ## Duplicates<br/>
 ![](image/advanced-editing-duplicate.png)<br/>
+
 
 ## Material Reassignment<br/>
 ![](image/advanced-editing-material-reassignment.png)<br/>
