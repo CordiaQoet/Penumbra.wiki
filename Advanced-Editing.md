@@ -40,17 +40,17 @@ You can hover the "used x time(s)" on the right to know in which option(s) that 
 - Store all manipulations for that option to your clipboard.
 - Write as a Textools file (.meta).
 
-All sections work on the same idea: select what will be affected, then stage the edit with the "+" icon. That will add a new line than you can now edit.
+All sections work on the same idea: select what will be affected, then stage the edit with the `+` icon. That will add a new line than you can now edit.
 
 ### Equipment Paremater Edits (EQP)<br/>
 ![](image/advanced-editing-meta-eqp.png)<br/>
 Used for various visibility interaction between piece of gear.<br/>
-Set the ID of the item and slot, hover each boxes to know what they do.
+Set the ID of the item and slot to stage the edit, hover each boxes to know what they do.
 
 ### Racial Model Edits (EQDP)<br/>
 ![](image/advanced-editing-meta-eqdp.png)<br/>
 Used to tell the game if it needs to use a dedicated model and/or material for a given race/gender.<br/>
-Set the ID of the item, race, gender and the slot.<br/>
+Set the ID of the item, race, gender and slot to stage the edit.<br/>
 Male Midlander should be always ticked.<br/>
 If the box is unticked:<br/>
 - For male races other than Midlander, the game will use the midlander model/material.
@@ -58,18 +58,48 @@ If the box is unticked:<br/>
 
 ### Variant Edits (IMC)<br/>
 ![](image/advanced-editing-meta-imc.png)<br/>
+Used to manage variant item, variants are different items sharing the same model.
+Set the Object type, ID of the item, slot and variant ID to stage the edit.<br/>
+The numbers are as follow:
+- Material ID
+- Material animation ID (material.pap)
+- Decal ID
+- VFX ID
+- Sound ID<br/>
+The boxes are used to show or hide submeshes depending of their attributes, than you can set in the [Model tab](Model-IO).<br/>
+
+**⚠ Accessories have limited usage of that section as follow:**
+- No material animation ID
+- Decal ID
+- VFX ID
+- Sound ID
+- Only the attribute `A` works on them<br/>
 
 ### Extra Skeleton Parematers (EST)<br/>
 ![](image/advanced-editing-meta-est.png)<br/>
+Used to manage extra skeleton.
+Set the ID of the item, race, gender and slot to stage the edit.<br/>
+Select the skeleton ID.<br/>
+
+Only face, head gear, chest gear and hair can have an extra skeleton.
 
 ### Visor/Gimmick Edits (GMP)<br/>
 ![](image/advanced-editing-meta-gmp.png)<br/>
+Used to manage head gear visor effect.<br/>
+Set the ID of the item to stage the edit.<br/>
+WIP
 
 ### Racial Scaling Edits (RSP)<br/>
 ![](image/advanced-editing-meta-rsp.png)<br/>
+Used to change how size, tail lenght and burst sliders are affecting a character for a given race.<br/>
+Select the race and what you want to modify to stage the edit, then set the value to whatever you want.
 
 ## File Swaps<br/>
 ![](image/advanced-editing-file-swaps.png)<br/>
+Used to swap a file to another path, using only game path. Result is the same than extracting the said file and redirecting it to the aimed path, but without the need to store the file.<br/>
+- Left text input is for the source path, right is for the targeted path. Don't forget to stage the edit with the `+` icon.
+- Apply changes for the current option and save them to the json.
+- Revert the current changes.<br/>
 
 ## Merge Mods<br/>
 ![](image/advanced-editing-merge.png)<br/>
