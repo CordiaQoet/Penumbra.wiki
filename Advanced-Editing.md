@@ -1,5 +1,3 @@
-WIP
-
 ## Introduction<br/>
 This set of tabs is mostly used for mod authoring, you should fine everything you'd need to make or edit most mods.
 Most items have tooltips for more details about what they do.
