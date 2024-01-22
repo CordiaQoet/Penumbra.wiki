@@ -39,13 +39,19 @@ See that [section](Modpacking#little-explanation-about-game-paths) for a game pa
 
 ![](image/advanced-editing-import-from-screen.png)
 
-## Models
+## [Models](Model-IO)
 
 ## Materials
 
+WIP
+
 ## Textures
 
+WIP
+
 ## Shaders
+
+WIP
 
 ## Item Swap
 
