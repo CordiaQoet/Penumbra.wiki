@@ -48,7 +48,7 @@ Attributes are imported and exported from glTF as "extras". You can edit these o
 
 #### Blender
 
-In blender, glTF extras are imported and exported as object custom properties. These can be found and edited in the Properties pane, under Object Properties 🡒 Custom Properties. If adding a new attribute, make sure to set the Type to Boolean.
+In blender, glTF extras are imported and exported as object custom properties. These can be found and edited in the Properties pane, under Object Properties ➔ Custom Properties. If adding a new attribute, make sure to set the Type to Boolean.
 
 <table><tbody><tr><td><details>
   <summary><strong>Click for visual example</strong></summary>
@@ -72,9 +72,9 @@ These settings are based on Blender 4.0. Older versions may have slightly differ
 </details></td></tr></tbody></table>
 
 - **Format**<br/>All options should work correctly, however "glTF Separate" is recommended if providing files for debugging purposes.
-- [x] **Include 🡒 Data 🡒 Custom Properties**<br/>Enable if using custom properties to [author attributes](#attributes).
-- [x] **Mesh 🡒 Tangents**<br/>Typically should be enabled. While Penumbra _can_ calculate tangents, it's recommended that you leave that up to blender unless receiving errors.
-- [ ] **Shape Keys 🡒 Optimize Shape Keys 🡒 Use Sparse Accessor if better**<br/>**Must** be disabled, or imports will likely fail.
+- [x] **Include ➔ Data ➔ Custom Properties**<br/>Enable if using custom properties to [author attributes](#attributes).
+- [x] **Mesh ➔ Tangents**<br/>Typically should be enabled. While Penumbra _can_ calculate tangents, it's recommended that you leave that up to blender unless receiving errors.
+- [ ] **Shape Keys ➔ Optimize Shape Keys ➔ Use Sparse Accessor if better**<br/>**Must** be disabled, or imports will likely fail.
 
 ### Issues & Errors
 
