@@ -1,7 +1,6 @@
 WIP
 
 ## Introduction
-
 This set of tabs is mostly used for mod authoring, you should fine everything you'd need to make or edit most mods.
 Most items have tooltips for more details about what they do.
 
@@ -33,45 +32,53 @@ You can have a file with multiple redirection but not the have multiple files wi
 You can hover the "used x time(s)" on the right to know in which option(s) that file is used.
 
 ## Meta Manipulations
-
 ![](image/advanced-editing-meta.png)
 
-## File Swaps
+### Equipment Paremater Edits (EQP)
+![](image/advanced-editing-meta-eqp.png)
 
+### Racial Model Edits (EQDP)
+![](image/advanced-editing-meta-eqdp.png)
+
+### Variant Edits (IMC)
+![](image/advanced-editing-meta-imc.png)
+
+### Extra Skeleton Parematers (EST)
+![](image/advanced-editing-meta-est.png)
+
+### Visor/Gimmick Edits (GMP)
+![](image/advanced-editing-meta-gmp.png)
+
+### Racial Scaling Edits (RSP)
+![](image/advanced-editing-meta-rsp.png)
+
+## File Swaps
 ![](image/advanced-editing-file-swaps.png)
 
 ## Merge Mods
-
 ![](image/advanced-editing-merge.png)
 
 ## Duplicates
-
 ![](image/advanced-editing-duplicate.png)
 
 ## Material Reassignment
-
 ![](image/advanced-editing-material-reassignment.png)
 
 ## Import from Screen
-
 ![](image/advanced-editing-import-from-screen.png)
 
 ## [Models](Model-IO)
 
 ## Materials
-
 WIP
 
 ## Textures
-
 WIP
 
 ## Shaders
-
 WIP
 
 ## Item Swap
-
 ![](image/advanced-editing-item-swaps.png)
 
 ## Missing Files
