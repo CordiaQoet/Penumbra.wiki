@@ -7,13 +7,20 @@ Most items have tooltips for more details about what they do.
 
 The tabs "File Redirections", "Meta Manipulations", "File Swaps" and "Import from Screen" have a header allowing one to switch between the different options of the mod
 ![](image/advanced-editing-header.png)
+From left to right:
+- Select the default option.
+- Refresh the options if you manually edited the json.
+- Dropdown to select the option you're currently editing.
 
 ## File Redirections
-In this tab, you can tell what game file your mod will replace.
+In this tab, you can tell what game file your mod will replace. 
+**⚠ All files need to be put in a subfolder into the mod folder to show here.**
 
 See that [section](Modpacking#little-explanation-about-game-paths) for a game path explanation.
 
 ![](image/advanced-editing-redirects.png)
+The two first items are if your mod folder structure is respecting the game path logic, the number is the amount of folder the "Add paths" will use.
+
 
 ## Meta Manipulations
 
