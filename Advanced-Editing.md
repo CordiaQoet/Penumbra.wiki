@@ -29,6 +29,9 @@ See that [section](Modpacking#little-explanation-about-game-paths) for a game pa
 
 ![](image/advanced-editing-redirects2.png)
 
+You can have a file with multiple redirection but not the have multiple files with the same redirection. See the [Missing files tab](#Missing-Files) if Penumbra doesn't allow you to set a path even though you can't see another file with the game path you're trying to use.
+You can hover the "used x time(s)" on the right to know in which option(s) that file is used.
+
 ## Meta Manipulations
 
 ![](image/advanced-editing-meta.png)
