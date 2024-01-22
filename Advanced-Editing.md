@@ -122,7 +122,7 @@ Useful if you want to reduce your mod size on your disk. By default, Penumbra al
 Used mainly for old clothe mods, this tab is to edit which material the models in the mod will use for the skin.<br/>
 You can select which race/gender you want to edit, then the material suffix (usually `a`, `b` or `bibo`) and hit the `Change Material Suffix`.<br/>
 Alternatively, you can manually edit the material name in the table under and `Save All Changes`.<br/>
-Side note: The `Update Bibo Material` in the edit tab is basically doing an All Races and Genders, from b to bibo.<br/>
+Side note: The `Update Bibo Material` in the edit tab is basically doing a material reassignment for All Races and Genders, from b to bibo.<br/>
 
 ## Import from Screen<br/>
 ![](image/advanced-editing-import-from-screen.png)<br/>
