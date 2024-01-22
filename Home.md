@@ -9,6 +9,12 @@
 - [Advanced Editing](Advanced-Editing)<br/>
   In depth explanation of all Advanced Editing tabs.
 
+- [Texture Import/Export](Texture-Import-Export)<br/>
+  WIP
+
+- [Advanced Editing](Material-Editing)<br/>
+  WIP
+
 - [Modpacking with Penumbra](Modpacking)<br/>
   How to use Penumbra to pack your mods (WIP).
 
