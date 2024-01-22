@@ -27,7 +27,7 @@ See that [section](Modpacking#little-explanation-about-game-paths) for a game pa
 - Reload files if you manually added new files into your mod folder.
 - The text input box is for filtering the files shown, and the last buttons are for quick selection shortcut.
 
-![](image/advanced-editing-redirects.png)
+![](image/advanced-editing-redirects2.png)
 
 ## Meta Manipulations
 
