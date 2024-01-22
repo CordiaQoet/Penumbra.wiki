@@ -10,7 +10,7 @@
   In depth explanation of all Advanced Editing tabs.
 
 - [Modpacking with Penumbra](Modpacking)<br/>
-  How to use Penumbra to pack your mods.
+  How to use Penumbra to pack your mods (WIP).
 
 - [Model IO](Model-IO)<br/>
   Documentation and recommended configuration for working with the .mdl file format in Penumbra.
