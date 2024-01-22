@@ -22,23 +22,35 @@ See that [section](Modpacking#little-explanation-about-game-paths) for a game pa
 - Remove paths will remove path for the selected files.
 - Delete selected files is self explanatory, remove the file from your disk.<br/>
 **⚠ If you delete a file than have a redirection set, the redirection will not be removed and the tab [Missing files](#Missing-Files) will show up.**
-- Apply changes and save them to the json.
+- Apply changes for the current option and save them to the json.
 - Reload files if you manually added new files into your mod folder.
 - The text input box is for filtering the files shown, and the last buttons are for quick selection shortcut.
 
 ![](image/advanced-editing-redirects2.png)
 
-You can have a file with multiple redirection but not the have multiple files with the same redirection. See the [Missing files tab](#Missing-Files) if Penumbra doesn't allow you to set a path even though you can't see another file with the game path you're trying to use.
+You can have a file with multiple redirection **but not have multiple files with the same redirection.** See the [Missing files tab](#Missing-Files) if Penumbra doesn't allow you to set a path even though you can't see another file with the game path you're trying to use.<br/>
 You can hover the "used x time(s)" on the right to know in which option(s) that file is used.
 
 ## Meta Manipulations
 ![](image/advanced-editing-meta.png)
+- Apply changes for the current option and save them to the json.
+- Revert the current changes.
+- Add from Clipboard to add any manipulations you have copied before (if any).
+- Same as before, except than remove all manipulations not present in your clipboard (if your clipboard have at least one valid manipulation).
+- Store all manipulations for that option to your clipboard.
+- Write as a Textools files (.meta).
+
+All sections work on the same idea: select what will be affected, then stage the edit with the "+" icon. That will add a new line than you can now edit.
 
 ### Equipment Paremater Edits (EQP)
 ![](image/advanced-editing-meta-eqp.png)
+Used for various visibility interaction between piece of gear.<br/>
+Set the ID of the item and slot, hover each boxes to know what they do.
 
 ### Racial Model Edits (EQDP)
 ![](image/advanced-editing-meta-eqdp.png)
+Used to tell the game if it needs to use a dedicated model and/or material for a given race/gender.<br/>
+Set the ID of the item, race, gender and the slot.
 
 ### Variant Edits (IMC)
 ![](image/advanced-editing-meta-imc.png)
