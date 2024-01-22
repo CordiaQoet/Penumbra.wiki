@@ -3,6 +3,9 @@
 - [Reni Guides](https://reniguide.carrd.co) (external link)<br/>
   To get started with Penumbra and some other useful modding and posing plugins. Also include how to do most small edits.
 
+- [Edit Mod](Edit-Mod)<br/>
+  WIP.
+
 - [Advanced Editing](Advanced-Editing)<br/>
   In depth explanation of all Advanced Editing tabs.
 
