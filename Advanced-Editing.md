@@ -132,11 +132,9 @@ You can expand with the `►` arrow to see what is associated to a given asset (
 
 ## [Models](Model-IO)<br/>
 
-## Materials<br/>
-WIP
+## [Materials](Material-Editing)<br/>
 
-## Textures<br/>
-WIP
+## [Textures](Texture-Import-Export)<br/>
 
 ## Shaders<br/>
 WIP<br/>
