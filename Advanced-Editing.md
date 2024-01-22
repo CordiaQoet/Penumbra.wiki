@@ -6,8 +6,8 @@ The tabs `File Redirections`, `Meta Manipulations`, `File Swaps` and `Import fro
 ![](image/advanced-editing-header.png)<br/>
 From left to right:
 - Select the default option.
-- Refresh the options if you manually edited the json.
-- Dropdown to select the option you're currently editing.
+- Refresh the options if the json have been manually edited.
+- Dropdown to select the option currently edited.
 
 ## File Redirections<br/>
 Used to tell what game file the mod will replace.<br/>
@@ -16,17 +16,17 @@ Used to tell what game file the mod will replace.<br/>
 See that [section](Modpacking#little-explanation-about-game-paths) for a game path explanation.
 
 ![](image/advanced-editing-redirects.png)<br/>
-- The two first items are if your mod folder structure is respecting the game path logic, the number is the amount of folder the `Add paths` will use for the selected files.
+- The two first items are if the mod folder structure is respecting the game path logic, the number is the amount of folder the `Add paths` will ignore, then it will use the rest of the path for the selected files.
 - Remove paths will remove path for the selected files.
-- Delete selected files is self explanatory, remove the file from your disk.<br/>
-**⚠ If you delete a file than have a redirection set, the redirection will not be removed and the tab [Missing files](#Missing-Files) will show up.**
+- Delete selected files is self explanatory, remove the file from the disk.<br/>
+**⚠ If a file is deleted than have a redirection set, the redirection will not be removed and the tab [Missing files](#Missing-Files) will show up.**
 - Apply changes for the current option and save them to the json.
-- Reload files if you manually added new files into your mod folder.
+- Reload files if there is new manually added files into the mod folder.
 - The text input box is for filtering the files shown, and the last buttons are for quick selection shortcut.
 
 ![](image/advanced-editing-redirects2.png)<br/>
 
-You can have a file with multiple redirection **but not have multiple files with the same redirection.** See the [Missing files tab](#Missing-Files) if Penumbra doesn't allow you to set a path even though you can't see another file with the game path you're trying to use.<br/>
+A file can have with multiple redirection **but multiple files can not have the same redirection.** See the [Missing files](#Missing-Files) tab if Penumbra doesn't allow to set a path even though you can't see another file with the game path you're trying to use.<br/>
 You can hover the `used x time(s)` on the right to know in which option(s) that file is used.
 
 ## Meta Manipulations<br/>
@@ -34,11 +34,11 @@ You can hover the `used x time(s)` on the right to know in which option(s) that 
 - Apply changes for the current option and save them to the json.
 - Revert the current changes.
 - Add from Clipboard to add any manipulations you have copied before (if any).
-- Same as before, except than remove all manipulations not present in your clipboard (if your clipboard have at least one valid manipulation).
-- Store all manipulations for that option to your clipboard.
+- Same as before, except than remove all manipulations not present in the clipboard (if the clipboard have at least one valid manipulation).
+- Store all manipulations for that option to the clipboard.
 - Write as a Textools file (.meta).
 
-All sections work on the same idea: select what will be affected, then stage the edit with the `+` icon. That will add a new line than you can now edit.
+All sections work on the same idea: select what will be affected, then stage the edit with the `+` icon. That will add a new line than can now be edited.
 
 ### Equipment Paremater Edits (EQP)<br/>
 ![](image/advanced-editing-meta-eqp.png)<br/>
@@ -64,7 +64,7 @@ The numbers are as follow:
 - Decal ID
 - VFX ID
 - Sound ID<br/>
-The boxes are used to show or hide submeshes depending of their attributes, than you can set in the [Model tab](Model-IO).<br/>
+The boxes are used to show or hide submeshes depending of their attributes than can be set in the [Model tab](Model-IO).<br/>
 
 **⚠ Accessories have limited usage of that section as follow:**
 - No material animation ID
@@ -101,18 +101,18 @@ Used to swap a file to another path, using only game path. Result is the same th
 
 ## Merge Mods<br/>
 ![](image/advanced-editing-merge.png)<br/>
-Used to either merge or split your mod.<br/>
+Used to either merge or split the current mod.<br/>
 ### Merge<br/>
-The first three lines are for merging, you set the target mod in the dropdown, then:
-- If your mod doesn't have any option, you have to set the group and option name. Penumbra will try to either create a new option if needed or add it to an existing option and merge.
-- If your mod have options, Penumbra will try to merge all of them.<br/>
+The first three lines are for merging, set the target mod in the dropdown, then:
+- If the current mod doesn't have any option, set the group and option name. Penumbra will try to either create a new option if needed or add it to an existing option and merge.
+- If the current mod have options, Penumbra will try to merge all of them.<br/>
 **⚠ If an option in the target mod already have the same redirection in the same option, the merging will fail and revert.**<br/>
 ### Split<br/>
-Here you can create a new mod with all or only some options of the current mod. Set the new mod name and select which option(s) you want to split, then hit `Split Off X Option(s)`.<br/>
+Used to create a new mod with all or only some options of the current mod. Set the new mod name and select which option(s) you want to split, then hit `Split Off X Option(s)`.<br/>
 
 ## Duplicates<br/>
 ![](image/advanced-editing-duplicate.png)<br/>
-Useful if you want to reduce your mod size on your disk. By default, Penumbra already scan for duplicates and redirect them when you import new mods.<br/>
+Useful for reducing the current mod size on the disk. By default, Penumbra already scan for duplicates and redirect them when importing new mods.<br/>
 - `Scan for Duplicates` will generate a hash for each files to compare them. If it find any duplicate, a new button will appear to delete and redirect them, and a list of duplicate found. Hitting that button will remove the duplicate and redirect the files as needed.
 - `Re-Duplicate and Normalize Mod` will do as it says, creating folders so all files are arranged as [Groupname]/[Optionname]/[GamePath], duplicating files if needed. **This is especially useful when one wants to edit a mod from Heliosphere.**<br/>
 
@@ -120,13 +120,15 @@ Useful if you want to reduce your mod size on your disk. By default, Penumbra al
 ![](image/advanced-editing-material-reassignment.png)<br/>
 **Only shows up if at least one mdl exists in the mod.**<br/>
 Used mainly for old clothe mods, this tab is to edit which material the models in the mod will use for the skin.<br/>
-You can select which race/gender you want to edit, then the material suffix (usually `a`, `b` or `bibo`) and hit the `Change Material Suffix`.<br/>
+Select which race/gender you want to edit, then the material suffix (usually `a`, `b` or `bibo`) and hit the `Change Material Suffix`.<br/>
 Alternatively, you can manually edit the material name in the table under and `Save All Changes`.<br/>
 Side note: The `Update Bibo Material` in the edit tab is basically doing a material reassignment for All Races and Genders, from b to bibo.<br/>
 
 ## Import from Screen<br/>
 ![](image/advanced-editing-import-from-screen.png)<br/>
-WIP
+Used to check game paths and import any model, material, texture and skeleton actually displayed on any actor.<br/>
+The header is for refreshing the list - this screen doesn't have any auto refresh feature - and to filter it. Hover the various checkboxes and icons for more info.<br/>
+You can expand with the `►` arrow to see what is associated to a given asset (model will shows all used materials, material will show all associated textures and shader) and either export a file or add a copy of that file in the current option of the mod.<br/>
 
 ## [Models](Model-IO)<br/>
 
