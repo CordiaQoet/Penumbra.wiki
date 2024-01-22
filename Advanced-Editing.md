@@ -139,7 +139,8 @@ WIP
 WIP
 
 ## Shaders<br/>
-WIP
+WIP<br/>
+Ny's witchcrafting territory.
 
 ## Item Swap<br/>
 ![](image/advanced-editing-item-swaps.png)<br/>
