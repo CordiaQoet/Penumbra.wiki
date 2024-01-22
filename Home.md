@@ -1,3 +1,6 @@
+## Disclamer<br/>
+This wiki is not a "how to Blender" or a "how to Photoshop" but will cover how you can import and use your assets with Penumbra.
+
 ## Contents
 
 - [Reni Guides](https://reniguide.carrd.co) (external link)<br/>
