@@ -118,9 +118,11 @@ Here you can create a new mod with all or only some options of the current mod. 
 
 ## Material Reassignment<br/>
 ![](image/advanced-editing-material-reassignment.png)<br/>
+WIP
 
 ## Import from Screen<br/>
 ![](image/advanced-editing-import-from-screen.png)<br/>
+WIP
 
 ## [Models](Model-IO)<br/>
 
