@@ -1,5 +1,5 @@
 ## Disclamer<br/>
-This wiki is not a "how to Blender" or a "how to Photoshop" but will cover how you can import and use your assets with Penumbra.
+This wiki is not a "how to Blender" or a "how to Photoshop" but will cover how to use Penumbra and how you can import and use your assets with it.
 
 ## Contents
 
