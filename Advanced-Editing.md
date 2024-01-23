@@ -1,0 +1,149 @@
+## Introduction<br/>
+This set of tabs is mostly used for mod authoring, you should find everything you'd need to make or edit most mods.
+Most items have tooltips for more details about what they do.
+
+The tabs `File Redirections`, `Meta Manipulations`, `File Swaps` and `Import from Screen` have a header allowing one to switch between the different options of the mod.<br/>
+![](image/advanced-editing-header.png)<br/>
+From left to right:
+- Select the default option.
+- Refresh the options if the json have been manually edited.
+- Dropdown to select the option currently edited.
+
+## File Redirections<br/>
+Used to tell what game file the mod will replace.<br/>
+**⚠ All files need to be put in a subfolder into the mod folder to show here.**
+
+See that [section](Modpacking#little-explanation-about-game-paths) for a game path explanation.
+
+![](image/advanced-editing-redirects.png)<br/>
+- The two first items are if the mod folder structure is respecting the game path logic, the number is the amount of folder the `Add paths` will ignore, then it will use the rest of the path for the selected files.
+- Remove paths will remove path for the selected files.
+- Delete selected files is self explanatory, remove the file from the disk.<br/>
+**⚠ If a file is deleted than have a redirection set, the redirection will not be removed and the tab [Missing files](#Missing-Files) will show up.**
+- Apply changes for the current option and save them to the json.
+- Reload files if there is new manually added files into the mod folder.
+- The text input box is for filtering the files shown, and the last buttons are for quick selection shortcut.
+
+![](image/advanced-editing-redirects2.png)<br/>
+
+A file can have with multiple redirection **but multiple files can not have the same redirection.** See the [Missing files](#Missing-Files) tab if Penumbra doesn't allow to set a path even though you can't see another file with the game path you're trying to use.<br/>
+You can hover the `used x time(s)` on the right to know in which option(s) that file is used.
+
+## Meta Manipulations<br/>
+![](image/advanced-editing-meta.png)<br/>
+- Apply changes for the current option and save them to the json.
+- Revert the current changes.
+- Add from Clipboard to add any manipulations you have copied before (if any).
+- Same as before, except than remove all manipulations not present in the clipboard (if the clipboard have at least one valid manipulation).
+- Store all manipulations for that option to the clipboard.
+- Write as a Textools file (.meta).
+
+All sections work on the same idea: select what will be affected, then stage the edit with the `+` icon. That will add a new line than can now be edited.
+
+### Equipment Paremater Edits (EQP)<br/>
+![](image/advanced-editing-meta-eqp.png)<br/>
+Used for various visibility interaction between piece of gear.<br/>
+Set the ID of the item and slot to stage the edit, hover each boxes to know what they do.
+
+### Racial Model Edits (EQDP)<br/>
+![](image/advanced-editing-meta-eqdp.png)<br/>
+Used to tell the game if it needs to use a dedicated model and/or material for a given race/gender.<br/>
+Set the ID of the item, race, gender and slot to stage the edit.<br/>
+Male Midlander should be always ticked.<br/>
+If the box is unticked:<br/>
+- For male races other than Midlander, the game will use the midlander model/material.
+- For female races, the game will use the female midlander model/material, unless female midlander is disabled then will use the male midlander model/material.
+
+### Variant Edits (IMC)<br/>
+![](image/advanced-editing-meta-imc.png)<br/>
+Used to manage variant item, variants are different items sharing the same model.
+Set the Object type, ID of the item, slot and variant ID to stage the edit.<br/>
+The numbers are as follow:
+- Material ID
+- Material animation ID (material.pap)
+- Decal ID
+- VFX ID
+- Sound ID<br/>
+The boxes are used to show or hide submeshes depending of their attributes than can be set in the [Model tab](Model-IO).<br/>
+
+**⚠ Accessories have limited usage of that section as follow:**
+- No material animation ID
+- Decal ID
+- VFX ID
+- Sound ID
+- Only the attribute `A` works on them<br/>
+
+### Extra Skeleton Parematers (EST)<br/>
+![](image/advanced-editing-meta-est.png)<br/>
+Used to manage extra skeleton.
+Set the ID of the item, race, gender and slot to stage the edit.<br/>
+Select the skeleton ID.<br/>
+
+Only face, head gear, chest gear and hair can have an extra skeleton.
+
+### Visor/Gimmick Edits (GMP)<br/>
+![](image/advanced-editing-meta-gmp.png)<br/>
+Used to manage head gear visor effect.<br/>
+Set the ID of the item to stage the edit.<br/>
+WIP
+
+### Racial Scaling Edits (RSP)<br/>
+![](image/advanced-editing-meta-rsp.png)<br/>
+Used to change how size, tail lenght and burst sliders are affecting a character for a given race.<br/>
+Select the race and what you want to modify to stage the edit, then set the value to whatever you want.
+
+## File Swaps<br/>
+![](image/advanced-editing-file-swaps.png)<br/>
+Used to swap a file to another path, using only game path. Result is the same than extracting the said file and redirecting it to the aimed path, but without the need to store the file.<br/>
+- Left text input is for the source path, right is for the targeted path. Don't forget to stage the edit with the `+` icon.
+- Apply changes for the current option and save them to the json.
+- Revert the current changes.<br/>
+
+## Merge Mods<br/>
+![](image/advanced-editing-merge.png)<br/>
+Used to either merge or split the current mod.<br/>
+### Merge<br/>
+The first three lines are for merging, set the target mod in the dropdown, then:
+- If the current mod doesn't have any option, set the group and option name. Penumbra will try to either create a new option if needed or add it to an existing option and merge.
+- If the current mod have options, Penumbra will try to merge all of them.<br/>
+**⚠ If an option in the target mod already have the same redirection in the same option, the merging will fail and revert.**<br/>
+### Split<br/>
+Used to create a new mod with all or only some options of the current mod. Set the new mod name and select which option(s) you want to split, then hit `Split Off X Option(s)`.<br/>
+
+## Duplicates<br/>
+![](image/advanced-editing-duplicate.png)<br/>
+Useful for reducing the current mod size on the disk. By default, Penumbra already scan for duplicates and redirect them when importing new mods.<br/>
+- `Scan for Duplicates` will generate a hash for each files to compare them. If it find any duplicate, a new button will appear to delete and redirect them, and a list of duplicate found. Hitting that button will remove the duplicate and redirect the files as needed.
+- `Re-Duplicate and Normalize Mod` will do as it says, creating folders so all files are arranged as [Groupname]/[Optionname]/[GamePath], duplicating files if needed. **This is especially useful when one wants to edit a mod from Heliosphere.**<br/>
+
+## Material Reassignment<br/>
+![](image/advanced-editing-material-reassignment.png)<br/>
+**Only shows up if at least one mdl exists in the mod.**<br/>
+Used mainly for old clothe mods, this tab is to edit which material the models in the mod will use for the skin.<br/>
+Select which race/gender you want to edit, then the material suffix (usually `a`, `b` or `bibo`) and hit the `Change Material Suffix`.<br/>
+Alternatively, you can manually edit the material name in the table under and `Save All Changes`.<br/>
+Side note: The `Update Bibo Material` in the edit tab is basically doing a material reassignment for All Races and Genders, from b to bibo.<br/>
+
+## Import from Screen<br/>
+![](image/advanced-editing-import-from-screen.png)<br/>
+Used to check game paths and import any model, material, texture and skeleton actually displayed on any actor.<br/>
+The header is for refreshing the list - this screen doesn't have any auto refresh feature - and to filter it. Hover the various checkboxes and icons for more info.<br/>
+You can expand with the `►` arrow to see what is associated to a given asset (model will shows all used materials, material will show all associated textures and shader) and either export a file or add a copy of that file in the current option of the mod.<br/>
+
+## [Models](Model-IO)<br/>
+
+## [Materials](Material-Editing)<br/>
+
+## [Textures](Texture-Import-Export)<br/>
+
+## Shaders<br/>
+WIP<br/>
+Ny's witchcrafting territory.
+
+## Item Swap<br/>
+![](image/advanced-editing-item-swaps.png)<br/>
+WIP<br/>
+
+## Missing Files<br/>
+![](image/advanced-editing-missing-files.png)<br/>
+This tab shows up if you delete a file which still have a redirection set to it. If you deleted it on purpose, hit the `Remove Missing Files from Mod` to free the redirection so you could use it again.

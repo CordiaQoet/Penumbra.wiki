@@ -1,4 +1,25 @@
+## Disclamer<br/>
+This wiki is not a "how to Blender" or a "how to Photoshop" but will cover how you can import and use your assets with Penumbra.
+
 ## Contents
 
-- [Model IO](https://github.com/xivdev/Penumbra/wiki/Model-IO)<br/>
+- [Reni Guides](https://reniguide.carrd.co) (external link)<br/>
+  To get started with Penumbra and some other useful modding and posing plugins. Also include how to do most small edits.
+
+- [Edit Mod](Edit-Mod)<br/>
+  WIP
+
+- [Advanced Editing](Advanced-Editing)<br/>
+  In depth explanation of all Advanced Editing tabs.
+
+- [Texture Import/Export](Texture-Import-Export)<br/>
+  WIP
+
+- [Advanced Editing](Material-Editing)<br/>
+  WIP
+
+- [Modpacking with Penumbra](Modpacking)<br/>
+  How to use Penumbra to pack your mods (WIP).
+
+- [Model IO](Model-IO)<br/>
   Documentation and recommended configuration for working with the .mdl file format in Penumbra.
