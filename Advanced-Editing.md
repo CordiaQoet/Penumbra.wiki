@@ -48,26 +48,25 @@ Set the ID of the item and slot to stage the edit, hover each boxes to know what
 Note: If an item hides another slot, it will use the metadata of the same ID for that slot. Example: a body ID 6132 hides the legs and whatever item is currently equipped in the leg slot the metadata of legs ID 6132 will be used.
 <table><td><details>
   <summary><strong>Detailed list</strong></summary>
-  <details>
-    <summary>Head</summary>
-    Enabled | Hide Scalp | Hide Hair | Show Hair Override | Hide Neck | Show Necklace | Unknown 46 | Show Earrings | Show Earrings (Human) | Show Earrings(Au Ra) | Show Ears (Human) | Show Ears (Miqo'te) | Show Ears(Au Ra) | Show Ears(Viera) | Unknown 54 | Unknown 55 | Show on Hrothgar | Show on Viera | Use EVP Table
-  </details>
-  <details>
-    <summary>Body</summary>
-    Enabled | Hide Waist | Hide Thigh Pads | Hide Small Gloves | Unknown 4 | Hide Medium Gloves | Hide Large Gloves | Hide Gorget | Show Legs | Show Hands | Show Head | Show Necklace | Show Bracelet | Show Tail | Disable Breast Physics | Use EVP Table
-  </details>
-  <details>
-    <summary>Hands</summary>
-    Enabled | Hide Elbow | Hide Forearm | Unknown 27 | Show Bracelet | Show Left Ring | Show Ring Ring | Unknown 31
-  </details>
-  <details>
-    <summary>Legs</summary>
-    Enabled | Hide Thigh Pads | Hide Small Boots | Hide Medium Boots | Unknown 20 | Show Foot | Show Tail | Unknown 23
-  </details>
-  <details>
-    <summary>Feet</summary>
-    Enabled | Hide Knees | Hide Calves | Hide Ankles | Unknown 36 | Unknown 37 | Unknown 38 | Unknown 39
-  </details>
+  <table>
+    <tbody>
+      <tr>
+        <td><b>Head</b></td><td>Enabled</td><td>Hide Scalp</td><td>Hide Hair</td><td>Show Hair Override</td><td>Hide Neck</td><td>Show Necklace</td><td>Unknown 46</td><td>Show Earrings</td><td>Show Earrings (Human)</td><td>Show Earrings(Au Ra)</td><td>Show Ears (Human)</td><td>Show Ears (Miqo'te)</td><td>Show Ears(Au Ra)</td><td>Show Ears(Viera)</td><td>Unknown 54</td><td>Unknown 55</td><td>Show on Hrothgar</td><td>Show on Viera</td><td>Use EVP Table</td>
+      </tr>
+      <tr>
+        <td><b>Body</b></td><td>Enabled</td><td>Hide Waist</td><td>Hide Thigh Pads</td><td>Hide Small Gloves</td><td>Unknown 4</td><td>Hide Medium Gloves</td><td>Hide Large Gloves</td><td>Hide Gorget</td><td>Show Legs</td><td>Show Hands</td><td>Show Head</td><td>Show Necklace</td><td>Show Bracelet</td><td>Show Tail</td><td>Disable Breast Physics</td><td>Use EVP Table</td>
+      </tr>
+      <tr>
+        <td><b>Hands</b></td><td>Enabled</td><td>Hide Elbow</td><td>Hide Forearm</td><td>Unknown 27</td><td>Show Bracelet</td><td>Show Left Ring</td><td>Show Ring Ring</td><td>Unknown 31</td>
+      </tr>
+      <tr>
+        <td><b>Legs</b></td><td>Enabled</td><td>Hide Thigh Pads</td><td>Hide Small Boots</td><td>Hide Medium Boots</td><td>Unknown 20</td><td>Show Foot</td><td>Show Tail</td><td>Unknown 23</td>
+      </tr>
+      <tr>
+        <td><b>Feet</b></td><td>Enabled</td><td>Hide Knees</td><td>Hide Calves</td><td>Hide Ankles</td><td>Unknown 36</td><td>Unknown 37</td><td>Unknown 38</td><td>Unknown 39</td>
+      </tr>
+    </tbody>
+  </table>
 </details></td></table>
 
 ### Racial Model Edits (EQDP)<br/>
