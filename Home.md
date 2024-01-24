@@ -13,10 +13,10 @@ This wiki is not a "how to Blender" or a "how to Photoshop" but will cover how t
   In depth explanation of all Advanced Editing tabs.
 
 - [Texture Import/Export](Texture-Import-Export)<br/>
-  WIP
+  *Soon(tm)*
 
 - [Material Editing](Material-Editing)<br/>
-  WIP
+  *Soon(tm)*
 
 - [Modpacking with Penumbra](Modpacking)<br/>
   How to use Penumbra to pack your mods (WIP).
