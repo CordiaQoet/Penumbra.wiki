@@ -46,7 +46,7 @@ Used for various visibility interaction between piece of gear.<br/>
 Set the ID of the item and slot to stage the edit, hover each boxes to know what they do.<br/>
 
 Note: If an item hides another slot, it will use the metadata of the same ID for that slot. Example: a body ID 6132 hides the legs and whatever item is currently equipped in the leg slot the metadata of legs ID 6132 will be used.
-<table><td><details>
+<details>
   <summary><strong>Detailed list</strong></summary>
   <table>
     <tbody>
@@ -67,7 +67,7 @@ Note: If an item hides another slot, it will use the metadata of the same ID for
       </tr>
     </tbody>
   </table>
-</details></td></table>
+</details>
 
 ### Racial Model Edits (EQDP)<br/>
 ![](image/advanced-editing-meta-eqdp.png)<br/>
