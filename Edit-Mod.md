@@ -15,8 +15,8 @@ To rename your mod folder, enter the new name and hit `Rename Mod Directory`.<br
 ![](image/edit-mod-option.png)<br/>
 Type your group name and hit the `+` to add a new group.<br/>
 Group can be two type:
-- Multi Group: can have multiple options active at once.
-- Single Group: can have only one option active at once.<br/>
+- Single Group: can have only one option active at once.
+- Multi Group: can have multiple options active at once.<br/>
 
 The checkboxes here is to choose the default options enables or not when freshly installed.<br/>
 Each groups and options can have their own description.
