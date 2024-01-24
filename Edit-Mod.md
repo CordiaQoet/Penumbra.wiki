@@ -3,13 +3,13 @@ This tab is used for base settings of the mod, Name, Author, Version, Website, D
 ## Local file management<br/>
 
 ![](image/edit-mod.png)<br/>
-`Open Mod Directory` opens your mod folder in your file explorer.<br/>
-`Reload Mod` reloads the json of your mod in case they're been manually edited.<br/>
-`Export Mod` exports your mod as a `.pmp` file in the `Default Mod Export Directory` set in Penumbra settings. If no default export directory have been set, export to your Penumbra Root Directory.<br/>
-`Delete Export` is only available if Penumbra found an export in your `Default Mod Export Directory` and will delete it (need to hold your deletion modifier).<br/>
-`Restore From Export` is only available if Penumbra found an export in your `Default Mod Export Directory`. It will restore the mod to the state if was when exported (need to hold your deletion modifier).<br/>
+- `Open Mod Directory` opens your mod folder in your file explorer.<br/>
+- `Reload Mod` reloads the json of your mod in case they're been manually edited.<br/>
+- `Export Mod` exports your mod as a `.pmp` file in the `Default Mod Export Directory` set in Penumbra settings. If no default export directory have been set, export to your Penumbra Root Directory.<br/>
+- `Delete Export` is only available if Penumbra found an export in your `Default Mod Export Directory` and will delete it (need to hold your deletion modifier).<br/>
+- `Restore From Export` is only available if Penumbra found an export in your `Default Mod Export Directory`. It will restore the mod to the state if was when exported (need to hold your deletion modifier).<br/>
 To rename your mod folder, enter the new name and hit `Rename Mod Directory`.<br/>
-`Update Bibo Material` is for mods made for Bibo body mod pre 2.0. **⚠ Do not hit that button if the mod is "Gen3" or male based, it will break it!**
+- `Update Bibo Material` is for mods made for Bibo body mod pre 2.0.<br/>**⚠ Do not hit that button if the mod is "Gen3" or male based, it will break it!**
 
 ## Option's settings<br/>
 ![](image/edit-mod-option.png)<br/>
