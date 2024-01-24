@@ -44,6 +44,29 @@ All sections work on the same idea: select what will be affected, then stage the
 ![](image/advanced-editing-meta-eqp.png)<br/>
 Used for various visibility interaction between piece of gear.<br/>
 Set the ID of the item and slot to stage the edit, hover each boxes to know what they do.
+<table><td><details>
+  <summary><strong>Detailed list</strong></summary>
+  <details>
+    <summary>Head</summary>
+    Enabled | Hide Scalp | Hide Hair | Show Hair Override | Hide Neck | Show Necklace | Unknown 46 | Show Earrings | Show Earrings (Human) | Show Earrings(Au Ra) | Show Ears (Human) | Show Ears (Miqo'te) | Show Ears(Au Ra) | Show Ears(Viera) | Unknown 54 | Unknown 55 | Show on Hrothgar | Show on Viera | Use EVP Table
+  </details>
+  <details>
+    <summary>Body</summary>
+    Enabled | Hide Waist | Hide Thigh Pads | Hide Small Gloves | Unknown 4 | Hide Medium Gloves | Hide Large Gloves | Hide Gorget | Show Legs | Show Hands | Show Head | Show Necklace | Show Bracelet | Show Tail | Disable Breast Physics | Use EVP Table
+  </details>
+  <details>
+    <summary>Hands</summary>
+    Enabled | Hide Elbow | Hide Forearm | Unknown 27 | Show Bracelet | Show Left Ring | Show Ring Ring | Unknown 31
+  </details>
+  <details>
+    <summary>Legs</summary>
+    Enabled | Hide Thigh Pads | Hide Small Boots | Hide Medium Boots | Unknown 20 | Show Foot | Show Tail | Unknown 23
+  </details>
+  <details>
+    <summary>Feet</summary>
+    Enabled | Hide Knees | Hide Calves | Hide Ankles | Unknown 36 | Unknown 37 | Unknown 38 | Unknown 39
+  </details>
+</details></td></table>
 
 ### Racial Model Edits (EQDP)<br/>
 ![](image/advanced-editing-meta-eqdp.png)<br/>
