@@ -64,6 +64,7 @@ The numbers are as follow:
 - Decal ID
 - VFX ID
 - Sound ID<br/>
+
 The boxes are used to show or hide submeshes depending of their attributes than can be set in the [Model tab](Model-IO).<br/>
 
 **⚠ Accessories have limited usage of that section as follow:**
@@ -142,7 +143,11 @@ Ny's witchcrafting territory.
 
 ## Item Swap<br/>
 ![](image/advanced-editing-item-swaps.png)<br/>
-WIP<br/>
+Used to swap what item a mod replace, as a new mod or as a new option in the current mod.<br/>
+Set the new mod name or the group and option name you want you swap to go, select the slot you want, the item to move and the new targeted item.<br/>
+In case the target item have variants, a warning will show saying the amount of variant that swap will affect and hovering that warning shows the names of them.<br/>
+Penumbra will show all changes that swap will do.<br/>
+**⚠ In case of a mod having dependencies, make sure these are enable in the current collection and tick the box `Use Entire Collection`.**<br/>
 
 ## Missing Files<br/>
 ![](image/advanced-editing-missing-files.png)<br/>
