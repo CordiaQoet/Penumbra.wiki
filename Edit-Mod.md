@@ -1,4 +1,4 @@
-This tab is used for base settings of the mod, Name, Author, Version, Website, Description, local file management and options.<br/>
+This tab is used for base settings of the mod, Name, Author, Version, Website, Description, Tags, local file management and options.<br/>
 
 ## Local file management<br/>
 
