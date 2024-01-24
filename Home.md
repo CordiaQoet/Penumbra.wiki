@@ -15,7 +15,7 @@ This wiki is not a "how to Blender" or a "how to Photoshop" but will cover how t
 - [Texture Import/Export](Texture-Import-Export)<br/>
   WIP
 
-- [Advanced Editing](Material-Editing)<br/>
+- [Material Editing](Material-Editing)<br/>
   WIP
 
 - [Modpacking with Penumbra](Modpacking)<br/>
