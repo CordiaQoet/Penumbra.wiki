@@ -86,7 +86,8 @@ These settings are based on Blender 4.0. Older versions may have slightly differ
 
 - **Format**<br/>All options should work correctly, however "glTF Separate" is recommended if providing files for debugging purposes.
 - [x] **Include ➔ Data ➔ Custom Properties**<br/>Enable if using custom properties to [author attributes](#attributes).
-- [x] **Mesh ➔ Tangents**<br/>Typically should be enabled. While Penumbra _can_ calculate tangents, it's recommended that you leave that up to blender unless receiving errors.
+- [x] **Data ➔ Mesh ➔ Tangents**<br/>Typically should be enabled. While Penumbra _can_ calculate tangents, it's recommended that you leave that up to blender unless receiving errors.
+- [x] **Data ➔ Mesh ➔ Attributes**<br/>Penumbra uses custom attributes for vertex colours. While Blender does export these as colour by default, keeping this enabled is recommended as a safety net.
 - [ ] **Shape Keys ➔ Optimize Shape Keys ➔ Use Sparse Accessor if better**<br/>**Must** be disabled, or imports will likely fail.
 
 ### Issues & Errors
@@ -111,6 +112,15 @@ There have been (fair) queries as to why we do not use FBX (another commonly use
 If your preferred 3D workspace does not currently support glTF, Blender is free, and able to import and export both glTF and FBX, and as such can be used to convert between the two formats. This is recognised to be clunky, and a more robust solution may be implemented in future - but for now, we're focused on making the glTF output as watertight as possible!
 
 ## Changelog
+**1.0.0.4**
+- export will no longer error out on models with invalid attribute data (it'll warn about it though).
+- exported materials now also utilise specular factor as well as color, which should fix Blender 3.6 export compatibility.
+- export will now use the `_FFXIV_COLOR` custom attribute for vertex colour data. This should result in it still being editable in vertex paint mode, but not visible by default (no more blue skin!).
+- import will also check for the `_FFXIV_COLOR` attribute, falling back to `COLOR_0` if it does not exist.
+- import now uses 32bit floats for normals and UVs.
+- import can now import meshes with multiple primitives. As with multiple submeshes, only the first material will be used - XIV does not support more than one material per mesh.
+- import and export will now correctly clear errors and warnings between runs.
+
 **1.0.0.3**
 - both import and export can now report warnings if non-fatal issues occured.
 - export has a new option that will generate missing bones.<br/>**warning:** this can hide misconfigured skeletons, and leave you with a useless export. only enable for models that you know have broken weighting.
